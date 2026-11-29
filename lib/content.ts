@@ -1,3 +1,4 @@
+
 export const profile = {
   name: 'Amin Mahad',
   email: 'aminmahadd@gmail.com',
@@ -133,11 +134,11 @@ export const projects = [
     summary: 'Analysing and forecasting electricity consumption in Finland using ARIMA and SARIMA models.',
 
     methods: [
-  'R',
-  'Time Series',
-  'ARIMA',
-  'SARIMA'
-],
+      'R',
+      'Time Series',
+      'ARIMA',
+      'SARIMA'
+    ],
 
     pdf: '',
 
@@ -157,6 +158,41 @@ export const projects = [
       [
         'Limitations',
         'Forecast accuracy was evaluated during the first week of January 2025. Residual autocorrelation remained in both models, and external variables such as temperature and public holidays were not included.'
+      ]
+    ]
+  },
+
+  {
+    slug: 'stochastic-time-series',
+    number: '05',
+    category: 'Independent project',
+    title: 'Simulation of Stochastic Time Series',
+
+    summary: 'Comparing stationarity and temporal dependence in White Noise, Random Walk and AR(1) processes.',
+
+    methods: [
+      'Python',
+      'NumPy',
+      'Statsmodels',
+      'Stochastic processes',
+      'ADF',
+      'ACF'
+    ],
+
+    pdf: '',
+
+    sections: [
+      [
+        'Objective',
+        'I wanted to explore the differences between White Noise, Random Walk and AR(1) processes by simulating them in Python and examining their statistical properties.'
+      ],
+      [
+        'Methodology',
+        'I simulated three time series with 500 observations each, using an autoregressive coefficient of 0.7 for AR(1). I then applied first differencing, ADF tests and autocorrelation analysis to compare the processes.'
+      ],
+      [
+        'Results',
+        'As expected, the Random Walk was non-stationary, while its first difference behaved similarly to White Noise. The AR(1) process showed gradually decreasing autocorrelation. The ADF test results were consistent with these observations.'
       ]
     ]
   }
@@ -374,6 +410,48 @@ export const electricityResults = {
     forecast24h: '/images/electricity/forecast_24h.png',
     forecast168h: '/images/electricity/forecast_168h.png'
   }
+};
+
+
+/* ========================================
+   STOCHASTIC TIME SERIES PROJECT RESULTS
+======================================== */
+
+export const stochasticResults = {
+
+  observations: 500,
+  seed: 42,
+  arCoefficient: 0.7,
+  significanceLevel: 0.05,
+
+  adfTests: [
+    {
+      process: 'White Noise',
+      statistic: -22.3438,
+      pValue: '< 0.0001',
+      conclusion: 'Stationary'
+    },
+    {
+      process: 'Random Walk',
+      statistic: -0.2820,
+      pValue: '0.9280',
+      conclusion: 'Non-stationary'
+    },
+    {
+      process: 'Differenced Random Walk',
+      statistic: -22.6202,
+      pValue: '< 0.0001',
+      conclusion: 'Stationary'
+    },
+    {
+      process: 'AR(1)',
+      statistic: -9.0947,
+      pValue: '< 0.0001',
+      conclusion: 'Stationary'
+    }
+  ],
+
+  github: 'https://github.com/Aminos24/stochastic-time-series'
 };
 
 

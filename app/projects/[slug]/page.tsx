@@ -1,9 +1,11 @@
+
 import { projects } from '../../../lib/content';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 
 import ProjectResults from '../../../components/ProjectResults';
 import ElectricityResults from '../../../components/ElectricityResults';
+import StochasticResults from '../../../components/StochasticResults';
 
 import QuantumResults, {
   QuantumPortfolio,
@@ -106,6 +108,13 @@ export default async function Project({
           {p.slug === 'electricity-forecasting' &&
             title === 'Results' && (
               <ElectricityResults />
+            )}
+
+          {/* Stochastic time series project results */}
+
+          {p.slug === 'stochastic-time-series' &&
+            title === 'Results' && (
+              <StochasticResults />
             )}
 
         </section>
