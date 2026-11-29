@@ -128,7 +128,7 @@ export const projects = [
   {
     slug: 'electricity-forecasting',
     number: '04',
-    category: 'Independent project · Time Series Analysis',
+    category: 'Independent project',
     title: 'Electricity Consumption Forecasting',
 
     summary: 'Analysing and forecasting electricity consumption in Finland using ARIMA and SARIMA models.',

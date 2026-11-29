@@ -7,16 +7,18 @@ import { profile } from '../lib/content';
 const translations = {
   en: {
     intro: [
-      'I am a Computer Science student at the University of Eastern Finland, with a minor in Data Science and Statistics. My academic interests centre on Bayesian inference, statistical modelling and machine learning, particularly the use of computational methods to understand complex phenomena and uncertainty.',
+      'I am a Computer Science student at the University of Eastern Finland, with a minor in Data Science and Statistics.',
 
-      'Alongside my studies, I have gained several years of professional experience in IT at the University of Eastern Finland and Enfo. I am currently working on my bachelor’s thesis on Markov Chain Monte Carlo (MCMC) methods, with the longer-term goal of pursuing a career in data science and statistical research.'
+      'Alongside my studies, I have gained several years of professional experience in IT at the University of Eastern Finland and Enfo. I am currently working on my bachelor’s thesis on Markov Chain Monte Carlo (MCMC) methods, with the long-term goal of pursuing a career in data science and statistical research.'
     ],
     email: 'Email'
   },
 
   fi: {
     intro: [
-      'Opiskelen tietojenkäsittelytiedettä Itä-Suomen yliopistossa, sivuaineenani datatiede ja tilastotiede. Kiinnostukseni painottuu bayesilaiseen päättelyyn, tilastolliseen mallintamiseen ja koneoppimiseen. Minulla on usean vuoden työkokemus IT-alalta, ja tavoitteeni on suunnata urani datatieteen pariin sekä soveltaa tilastollisia menetelmiä käytännön ongelmien ratkaisemiseen ja ilmiöiden ymmärtämiseen.'
+      'Opiskelen tietojenkäsittelytiedettä Itä-Suomen yliopistossa, sivuaineenani datatiede ja tilastotiede.',
+
+      'Opintojeni ohella olen kerryttänyt usean vuoden työkokemuksen IT-alalta Itä-Suomen yliopistossa ja Enfolla. Teen parhaillaan kandidaatintutkielmaani Markov Chain Monte Carlo (MCMC) -menetelmistä. Pitkän aikavälin tavoitteenani on rakentaa ura datatieteen ja tilastotieteellisen tutkimuksen parissa.'
     ],
     email: 'Sähköposti'
   }

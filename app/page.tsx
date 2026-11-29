@@ -31,9 +31,7 @@ export default function Home() {
             >
 
               <div className="project-top">
-                <span>
-                  {p.number} / {p.category}
-                </span>
+                <span>{p.category}</span>
                 <span>↗</span>
               </div>
 
@@ -67,19 +65,15 @@ export default function Home() {
         <div className="interests-content">
 
           <p>
-            My main interests are Bayesian inference,
-            statistical modelling, Markov Chain Monte Carlo
-            (MCMC) methods and machine learning. I am
-            particularly interested in how statistical and
-            computational methods can be used to understand
-            data and uncertainty.
+            Interested in Bayesian inference, computational
+            statistics, probabilistic modelling, time series
+            analysis and machine learning.
           </p>
 
           <p>
-            I also enjoy working with different stages of
-            data analysis, including data cleaning,
-            exploration, visualisation, building statistical
-            models and interpreting their results.
+            I enjoy working with data, from exploring and
+            visualising datasets to building statistical
+            models and interpreting results.
           </p>
 
           <p className="toolkit">
