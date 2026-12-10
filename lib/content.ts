@@ -205,6 +205,13 @@ export const projects = [
 
 export const experience = [
   {
+    role: 'Research Project Intern – Education Technology',
+    org: 'University of Eastern Finland · Learning Analytics Unit',
+    date: 'Dec 2026–Present',
+    description: 'Bibliometric and statistical data analysis using R and Scopus, evaluation of scientific software and digital learning tools, and support for international research projects.'
+  },
+
+  {
     role: 'IT Service Desk Technician',
     org: 'University of Eastern Finland',
     date: '2022–2026',
