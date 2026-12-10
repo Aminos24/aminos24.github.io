@@ -1,4 +1,3 @@
-
 import Hero from '../components/Hero';
 import Link from 'next/link';
 import {
@@ -159,8 +158,34 @@ export default function Home() {
           <article className="job" key={e.role}>
 
             <div>
+
               <h3>{e.role}</h3>
-              <p className="org">{e.org}</p>
+
+              <p className="org">
+
+                {e.org}
+
+                {e.group && e.url && (
+                  <>
+                    {' · '}
+
+                    <a
+                      href={e.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        color: 'inherit',
+                        textDecoration: 'underline'
+                      }}
+                    >
+                      {e.group} ↗
+                    </a>
+
+                  </>
+                )}
+
+              </p>
+
             </div>
 
             <span className="date">{e.date}</span>
