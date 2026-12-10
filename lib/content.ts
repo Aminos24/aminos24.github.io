@@ -206,7 +206,7 @@ export const projects = [
 export const experience = [
   {
   
-  role: 'Research Project Intern – Education Technology',
+  role: 'Research Project Intern',
   org: 'University of Eastern Finland',
   group: 'Learning Analytics Unit',
   url: 'https://sites.uef.fi/learning-analytics/',
